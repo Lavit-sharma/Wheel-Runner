@@ -1,0 +1,68 @@
+#big{
+    width:300px;
+    height:300px;
+    background-color: rgb(63, 63, 65);
+    text-align: center;
+    align-content: center;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: 10px dashed  rgb(63,63,65);
+    
+   
+}
+#meter{
+    width:250px;
+    height:50px;
+    background-color: rgb(206, 208, 206);
+    border-radius: 10px;
+    color:black;
+    text-align: center;
+    font-size: 50px;
+}
+#heading{
+    font-family:cursive ;
+}
+#small{
+    background-image:repeating-conic-gradient(rgb(241, 241, 241) 0deg 3deg, rgb(33, 33, 23) 3deg 6deg, rgb(225, 225, 233) 6deg 9deg);;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    align-content: center;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    gap:30px;
+    background-color: rgb(0, 187, 255);
+}
+@keyframes myani{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+     transform:rotate(360deg);
+    }
+}
+
+#inc,#dec,#anim{
+    background-color:rgb(162, 201, 18);
+    width: 100px;
+    height: 50px;
+    color: balck;
+}
+#btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    flex-direction: row;
+    background-color: rgb(34, 125, 9);
+    width: 100vw;
+    height:200px;
+}
